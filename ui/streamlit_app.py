@@ -1,6 +1,8 @@
 """Streamlit interface for the AMYPO RAG assistant (single-process cloud edition)."""
 from pathlib import Path
+import streamlit as st
 import sys
+
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
